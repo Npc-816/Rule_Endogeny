@@ -278,3 +278,42 @@ class RuleEndogenyOrchestrator:
 
     def _on_system_tick(self, event):
         pass
+
+    def get_model_rules(self) -> List[dict]:
+        """Return current rules from the v3 engine for lab display."""
+        rules = []
+        for rule in self.core.engine.rules.values():
+            rules.append({
+                "id": rule.id,
+                "type": rule.rule_type,
+                "description": rule.description,
+                "confidence": rule.confidence,
+                "compression_benefit": rule.compression_benefit,
+                "evidence_count": rule.evidence_count,
+                "meta_level": rule.meta_level,
+                "symbols_involved": rule.symbols_involved,
+            })
+        # Sort by compression_benefit descending
+        rules.sort(key=lambda r: r["compression_benefit"], reverse=True)
+        return rules
+
+    def get_audit_log(self, n: int = 100) -> List[dict]:
+        """Return recent audit log entries (v3 operator traces)."""
+        if not hasattr(self.core.engine, 'operator_traces'):
+            return self._audit_log[-n:] if self._audit_log else []
+        traces = self.core.engine.operator_traces
+        logs = []
+        for i, trace in enumerate(traces[-n:]):
+            logs.append({
+                "id": i + 1,
+                "timestamp": trace.timestamp,
+                "action": trace.operator,
+                "accepted": trace.accepted,
+                "l_before": trace.l_before,
+                "l_after": trace.l_after,
+                "delta": trace.delta_l,
+                "surprise": trace.surprise_region,
+                "symbols": trace.symbols,
+                "preview": f"{trace.operator} {'✓' if trace.accepted else '✗'} ΔL={trace.delta_l:.4f}"
+            })
+        return logs

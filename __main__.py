@@ -122,8 +122,11 @@ def run_demo(orch: RuleEndogenyOrchestrator):
         rule_info = tick_info.get("rule")
         rule_desc = ""
         if rule_info:
-            rule_desc = str(rule_info.get("description", ""))[-40:]
-        print(f"  [{i+1:2d}] {status:10s} -> {op:10s} "
+            if isinstance(rule_info, dict):
+                rule_desc = str(rule_info.get("description", ""))[-40:]
+            else:
+                rule_desc = str(rule_info)[-40:]
+        print(f"  [{i+1:2d}] {status:10s} -> {op or '--':10s} "
               f"{'ok' if accepted else '--'} {rule_desc}")
         time.sleep(0.1)
 

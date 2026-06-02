@@ -66,7 +66,7 @@ class RuleBrowser(ttk.Frame, AutoRefreshMixin):
         sort_var = tk.StringVar(value="confidence")
         sort_cb = ttk.Combobox(
             toolbar, textvariable=sort_var, width=14,
-            values=["置信度", "复杂度", "使用次数", "最近"],
+            values=["置信度", "压缩收益", "元层", "符号数"],
             state="readonly",
         )
         sort_cb.pack(side=tk.RIGHT, padx=(4, 0))
@@ -80,7 +80,7 @@ class RuleBrowser(ttk.Frame, AutoRefreshMixin):
         list_frame = tk.Frame(self, bg=t["bg_input"])
         list_frame.pack(fill=tk.BOTH, expand=True)
 
-        columns = ("#", "type", "confidence", "applied", "description")
+        columns = ("#", "type", "confidence", "meta", "desc")
         self._tree = ttk.Treeview(
             list_frame,
             columns=columns,
@@ -91,14 +91,14 @@ class RuleBrowser(ttk.Frame, AutoRefreshMixin):
         self._tree.heading("#", text="#", anchor="w")
         self._tree.heading("type", text="类型", anchor="w")
         self._tree.heading("confidence", text="置信度", anchor="e")
-        self._tree.heading("applied", text="应用次数", anchor="e")
-        self._tree.heading("description", text="描述", anchor="w")
+        self._tree.heading("meta", text="元层", anchor="e")
+        self._tree.heading("desc", text="描述", anchor="w")
 
         self._tree.column("#", width=40, minwidth=40, stretch=False)
         self._tree.column("type", width=100, minwidth=80)
         self._tree.column("confidence", width=90, minwidth=70, anchor="e")
-        self._tree.column("applied", width=70, minwidth=60, anchor="e")
-        self._tree.column("description", width=300, minwidth=150)
+        self._tree.column("meta", width=50, minwidth=50, anchor="e")
+        self._tree.column("desc", width=300, minwidth=150)
 
         scrollbar = ttk.Scrollbar(list_frame, orient="vertical", command=self._tree.yview)
         self._tree.configure(yscrollcommand=scrollbar.set)
@@ -234,14 +234,17 @@ class RuleBrowser(ttk.Frame, AutoRefreshMixin):
         for i, rule in enumerate(rules):
             rtype = rule.get("type", "unknown")
             confidence = rule.get("confidence", 0)
-            applied = rule.get("applied", 0)
-            desc = str(rule.get("description", rule))[:120]
+            meta_level = rule.get("meta_level", 0)
+            symbols = rule.get("symbols_involved", [])
+            desc = str(rule.get("description", rule))[:100]
+            if symbols:
+                desc = f"[{len(symbols)}] {desc}"
 
             conf_pct = f"{confidence * 100:.0f}%"
 
             self._tree.insert(
                 "", "end",
-                values=(i + 1, rtype, conf_pct, applied, desc),
+                values=(i + 1, rtype, conf_pct, f"L{meta_level}", desc),
                 tags=(f"conf_{min(int(confidence * 10), 9)}",),
             )
 

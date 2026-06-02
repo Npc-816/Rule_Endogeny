@@ -10,7 +10,7 @@ Upgradable to FAISS / Chroma vector database.
 
 import time
 import re
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple, Set
 
 
 def _tokenize(text: str) -> List[str]:
@@ -37,6 +37,8 @@ class MemoryStore:
         self.wb: List[dict] = []               # [{content, ts, tags, weight}]
         self.lts: List[dict] = []              # [{content, ts, tags, tokens, access_count}]
         self.wb_capacity = wb_capacity
+        self.lts_capacity = 500                # cap long-term store
+        self._lts_token_index: Dict[str, Set[int]] = {}  # token -> {entry_indices}
 
     # ── Working Buffer operations ────────────────────
 
@@ -74,28 +76,46 @@ class MemoryStore:
 
     def _promote_to_lts(self, entry: dict) -> None:
         content_text = str(entry["content"])
+        tokens = _tokenize(content_text)
         lts_entry = {
             "content": entry["content"],
             "ts": entry["ts"],
             "tags": entry["tags"],
-            "tokens": _tokenize(content_text),
+            "tokens": tokens,
             "access_count": 0,
             "last_access": 0,
         }
+        lts_idx = len(self.lts)
         self.lts.append(lts_entry)
+        for token in set(tokens):
+            self._lts_token_index.setdefault(token, set()).add(lts_idx)
+        # Cap enforcement: evict oldest
+        if len(self.lts) > self.lts_capacity:
+            self._evict_lts_oldest()
 
     def lts_store(self, content: Any, tags: Optional[List[str]] = None) -> None:
         """Store directly to long-term"""
         self._promote_to_lts({"content": content, "ts": time.time(), "tags": tags or []})
 
     def lts_search(self, query: str, top_k: int = 10, min_score: float = 0.0) -> List[dict]:
-        """Semantic search in long-term store"""
+        """Semantic search in long-term store using inverted index."""
         query_tokens = _tokenize(query)
         if not query_tokens or not self.lts:
             return []
 
+        # Use inverted index for O(k) candidate retrieval
+        candidate_indices: Set[int] = set()
+        for token in set(query_tokens):
+            candidate_indices.update(self._lts_token_index.get(token, set()))
+
+        if not candidate_indices:
+            return []
+
         scored = []
-        for i, entry in enumerate(self.lts):
+        for i in candidate_indices:
+            if i >= len(self.lts):
+                continue
+            entry = self.lts[i]
             score = _jaccard(query_tokens, entry["tokens"])
             tag_match = sum(1 for t in entry.get("tags", []) if t.lower() in query.lower())
             score += tag_match * 0.15
@@ -109,6 +129,25 @@ class MemoryStore:
             self.lts[idx]["last_access"] = time.time()
             result.append({"score": round(score, 3), **entry})
         return result
+
+    def _evict_lts_oldest(self) -> None:
+        """Evict the oldest single entry, maintaining the index."""
+        if not self.lts:
+            return
+        # Simple: evict oldest by timestamp
+        oldest_idx = min(range(len(self.lts)), key=lambda i: self.lts[i]["ts"])
+        evicted = self.lts.pop(oldest_idx)
+        # Remove tokens from index
+        for token in set(evicted["tokens"]):
+            if token in self._lts_token_index:
+                self._lts_token_index[token].discard(oldest_idx)
+                if not self._lts_token_index[token]:
+                    del self._lts_token_index[token]
+        # Shift indices for remaining entries in the index
+        for token_set in self._lts_token_index.values():
+            to_update = {i for i in token_set if i > oldest_idx}
+            token_set.difference_update(to_update)
+            token_set.update(i - 1 for i in to_update)
 
     def lts_prune(self, threshold: int = 0, max_age_hours: float = 72) -> int:
         """Remove stale low-access entries"""

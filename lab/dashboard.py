@@ -56,11 +56,11 @@ class Dashboard(ttk.Frame, AutoRefreshMixin):
         self._kpi_frames = {}
         kpis = [
             ("l_total", "L_total", t["accent_blue"]),
-            ("l_model", "L_model", t["accent_green"]),
-            ("l_data", "L_data", t["accent_yellow"]),
-            ("uptime", "运行时间", t["text_secondary"]),
-            ("processed", "已处理", t["accent_orange"]),
-            ("accept_rate", "接受率", t["text_primary"]),
+            ("compression", "总压缩", t["accent_green"]),
+            ("ticks", "Ticks", t["accent_yellow"]),
+            ("rules", "规则数", t["text_secondary"]),
+            ("uptime", "运行时间", t["accent_orange"]),
+            ("top_op", "最优算子", t["text_primary"]),
         ]
         for key, label, color in kpis:
             card = tk.Frame(kpi_frame, bg=t["bg_secondary"],
@@ -100,8 +100,6 @@ class Dashboard(ttk.Frame, AutoRefreshMixin):
 
         for label, color in [
             ("L_total", t["accent_blue"]),
-            ("L_model", t["accent_green"]),
-            ("L_data", t["accent_yellow"]),
         ]:
             dot = tk.Canvas(legend_frame, width=10, height=10,
                             bg=t["bg_secondary"], highlightthickness=0)
@@ -155,20 +153,26 @@ class Dashboard(ttk.Frame, AutoRefreshMixin):
 
         ce = stats.get("compression", {})
         dl = stats.get("description_length", {})
+        op_weights = stats.get("operator_weights", {})
 
-        # Update KPIs
+        # Update KPIs with v3 data
         self._kpi_frames["l_total"].config(
-            text=f"{safe_float(ce.get('l_total', dl.get('latest_l_total')), 0):.2f}")
-        self._kpi_frames["l_model"].config(
-            text=f"{safe_float(ce.get('l_model', dl.get('latest_l_model')), 0):.2f}")
-        self._kpi_frames["l_data"].config(
-            text=f"{safe_float(ce.get('l_data', dl.get('latest_l_data')), 0):.2f}")
+            text=f"{safe_float(stats.get('l_total_current', dl.get('latest_l_total')), 0):.2f}")
+        self._kpi_frames["compression"].config(
+            text=f"{safe_float(stats.get('total_compression', 0), 0):.2f}")
+        self._kpi_frames["ticks"].config(
+            text=str(stats.get("tick", stats.get("ticks", 0))))
+        self._kpi_frames["rules"].config(
+            text=str(stats.get("rules", 0)))
         self._kpi_frames["uptime"].config(
-            text=format_duration(stats.get("uptime_seconds", 0)))
-        self._kpi_frames["processed"].config(
-            text=str(stats.get("items_processed", 0)))
-        self._kpi_frames["accept_rate"].config(
-            text=format_percentage(stats.get("accept_rate", 0)))
+            text=format_duration(stats.get("uptime_seconds", stats.get("uptime", 0))))
+        # Top operator by weight
+        if op_weights:
+            top_op = max(op_weights, key=op_weights.get)
+            top_weight = op_weights[top_op]
+            self._kpi_frames["top_op"].config(text=f"{top_op} ({top_weight:.2f})")
+        else:
+            self._kpi_frames["top_op"].config(text="--")
 
         # Update chart history
         l_total = safe_float(ce.get("l_total", dl.get("latest_l_total")), None)

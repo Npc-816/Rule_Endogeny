@@ -148,11 +148,15 @@ class SymbolSpace:
 
         # Perturbation spreads to neighbors
         for neighbor_id in self._adjacency_out.get(node_id, []):
-            if neighbor_id in self.nodes:
-                spread = energy * 0.15 * self.relations[(node_id, neighbor_id)].weight
-                neighbor = self.nodes[neighbor_id]
-                neighbor.activation = min(1.0, neighbor.activation + spread)
-                neighbor.entropy = min(1.0, neighbor.entropy + spread * 0.3)
+            if neighbor_id not in self.nodes:
+                continue
+            relation_key = (node_id, neighbor_id)
+            if relation_key not in self.relations:
+                continue
+            spread = energy * 0.15 * self.relations[relation_key].weight
+            neighbor = self.nodes[neighbor_id]
+            neighbor.activation = min(1.0, neighbor.activation + spread)
+            neighbor.entropy = min(1.0, neighbor.entropy + spread * 0.3)
 
     # ── Graph structure metrics ────────────────────
 

@@ -1,7 +1,7 @@
 """
 Rule_Endogeny · Lab Log Viewer
-Real-time system decision log viewer showing KL calculations,
-compression decisions, and audit trail entries.
+Real-time operator trace viewer showing compression decisions,
+delta-L, and operator success/failure trails.
 """
 
 import tkinter as tk
@@ -52,7 +52,7 @@ class LogViewer(ttk.Frame, AutoRefreshMixin):
         self._action_filter = tk.StringVar(value="all")
         action_cb = ttk.Combobox(
             toolbar, textvariable=self._action_filter, width=14,
-            values=["全部", "压缩", "保留", "拒绝", "批量压缩"],
+            values=["全部", "induce", "compose", "dissolve", "resolve"],
             state="readonly",
         )
         action_cb.pack(side=tk.LEFT, padx=(4, 12))
@@ -77,7 +77,7 @@ class LogViewer(ttk.Frame, AutoRefreshMixin):
         list_frame = tk.Frame(self, bg=t["bg_input"])
         list_frame.pack(fill=tk.BOTH, expand=True, padx=0, pady=0)
 
-        columns = ("id", "time", "action", "kl", "l_total", "preview")
+        columns = ("id", "time", "operator", "delta", "surprise", "preview")
         self._tree = ttk.Treeview(
             list_frame, columns=columns, show="headings",
             selectmode="browse",
@@ -85,16 +85,16 @@ class LogViewer(ttk.Frame, AutoRefreshMixin):
 
         self._tree.heading("id", text="编号", anchor="e")
         self._tree.heading("time", text="时间", anchor="w")
-        self._tree.heading("action", text="操作", anchor="w")
-        self._tree.heading("kl", text="KL 得分", anchor="e")
-        self._tree.heading("l_total", text="L_total", anchor="e")
-        self._tree.heading("preview", text="数据预览", anchor="w")
+        self._tree.heading("operator", text="算子", anchor="w")
+        self._tree.heading("delta", text="ΔL", anchor="e")
+        self._tree.heading("surprise", text="惊奇", anchor="e")
+        self._tree.heading("preview", text="摘要", anchor="w")
 
         self._tree.column("id", width=40, minwidth=35, anchor="e")
         self._tree.column("time", width=70, minwidth=60)
-        self._tree.column("action", width=90, minwidth=80)
-        self._tree.column("kl", width=80, minwidth=60, anchor="e")
-        self._tree.column("l_total", width=80, minwidth=60, anchor="e")
+        self._tree.column("operator", width=90, minwidth=80)
+        self._tree.column("delta", width=80, minwidth=60, anchor="e")
+        self._tree.column("surprise", width=60, minwidth=50, anchor="e")
         self._tree.column("preview", width=250, minwidth=120)
 
         scrollbar = ttk.Scrollbar(list_frame, orient="vertical", command=self._tree.yview)
@@ -158,13 +158,13 @@ class LogViewer(ttk.Frame, AutoRefreshMixin):
             return
 
         detail = (
-            f"Log Entry #{values[0]}\n"
+            f"# 算子追踪 #{values[0]}\n"
             f"{'=' * 50}\n"
-            f"Time    : {values[1]}\n"
-            f"Action  : {values[2]}\n"
-            f"KL Score: {values[3]}\n"
-            f"L_total : {values[4]}\n"
-            f"Data    : {values[5]}\n"
+            f"时间  : {values[1]}\n"
+            f"算子  : {values[2]}\n"
+            f"ΔL    : {values[3]}\n"
+            f"惊奇  : {values[4]}\n"
+            f"摘要  : {values[5]}\n"
         )
 
         # Try to get full audit entry
@@ -233,27 +233,28 @@ class LogViewer(ttk.Frame, AutoRefreshMixin):
 
         t = self.theme
         for entry in logs:
-            action = entry.get("compress_action") or entry.get("kl_decision", "?")
+            action = entry.get("action", "?")
             if action_filter != "all" and action != action_filter:
                 continue
 
             log_id = entry.get("id", 0)
             ts = time.strftime("%H:%M:%S",
                                time.localtime(entry.get("timestamp", 0)))
-            kl_val = f"{entry.get('kl_value', 0):.4f}"
-            l_total = f"{entry.get('l_total', 0):.4f}"
-            preview = entry.get("data_preview", "")[:80]
+            delta_l = entry.get("delta", 0)
+            delta_str = f"{delta_l:+.4f}" if delta_l else "0.0000"
+            surprise = f"{entry.get('surprise', 0):.2f}" if entry.get('surprise') else "0.00"
+            preview = entry.get("preview", str(entry.get("symbols", ""))[:80])
 
-            # Color tag by action
-            tag = "keep"
-            if action in ("compress", "batch_compress"):
+            # Color tag by acceptance
+            tag = "reject"
+            if entry.get("accepted"):
                 tag = "compress"
-            elif action == "reject":
-                tag = "reject"
+            elif action is None:
+                tag = "keep"
 
             self._tree.insert(
                 "", "end",
-                values=(log_id, ts, action, kl_val, l_total, preview),
+                values=(log_id, ts, action, delta_str, surprise, preview),
                 tags=(tag,),
             )
 

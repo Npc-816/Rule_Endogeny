@@ -76,6 +76,8 @@ class SelfReferenceEngine:
         self.operator_traces: List[OperatorTrace] = []
         self.l_total_history: List[float] = []
         self._max_trace_history = 200
+        self._max_l_history = 500
+        self._max_rules = 100
 
         # Operator weights — now topology-conditioned
         self.operator_weights = {
@@ -97,6 +99,7 @@ class SelfReferenceEngine:
         self.escape_level: int = 0
         self.exploration_override_ticks: int = 0  # remaining forced exploration ticks
         self._stagnation_since_last_success: int = 0
+        self._stagnation_threshold: int = 3  # consecutive failures before escape
 
         # Rule diversity tracking
         self._rule_type_distribution: Dict[str, int] = defaultdict(int)
@@ -552,7 +555,7 @@ class SelfReferenceEngine:
 
         # Find the weakest candidate (lowest activation)
         target_id, target_node = min(candidates, key=lambda x: x[1].activation)
-        if target_node.activation > 0.50:
+        if target_node.activation > 0.65:
             return None
 
         affected = []
@@ -749,6 +752,12 @@ class SelfReferenceEngine:
         self.tick_count += 1
         l_before = self._L_total()
 
+        # Decay rule confidences each tick
+        for rule in self.rules.values():
+            rule.confidence *= 0.995  # ~5% per 100 ticks
+            if rule.confidence < 0.05:
+                rule.confidence = 0.05
+
         if self.tick_count <= 1:
             self.l_total_history.append(l_before)
             return {"tick": self.tick_count, "l_before": l_before,
@@ -783,9 +792,9 @@ class SelfReferenceEngine:
             result = self._exploitation_tick(l_before)
 
         self.l_total_history.append(result["l_after"])
+        if len(self.l_total_history) > self._max_l_history:
+            self.l_total_history = self.l_total_history[-self._max_l_history:]
         return result
-
-    # ── Exploration tick ───────────────────────────
 
     def _exploration_tick(self, l_before: float) -> dict:
         """Aggressively try all operators; accept even small compression."""
@@ -808,7 +817,7 @@ class SelfReferenceEngine:
                 self.operator_successes[op_name] += 1
                 rule.compression_benefit = -delta_l
                 rule.confidence = min(1.0, 0.3 + abs(delta_l) * 10)
-                self.rules[rule.id] = rule
+                self._add_rule(rule)
                 self.total_compression += abs(delta_l)
                 self._track_rule_diversity(rule)
                 self._update_operator_weight(op_name, True, delta_l, True)
@@ -836,7 +845,7 @@ class SelfReferenceEngine:
                 self.operator_successes["dissolve"] += 1
                 rule.compression_benefit = -delta_l
                 rule.confidence = 0.3
-                self.rules[rule.id] = rule
+                self._add_rule(rule)
                 self.total_compression += abs(delta_l)
                 self._track_rule_diversity(rule)
                 self.space.decay(dt=1.0)
@@ -911,7 +920,7 @@ class SelfReferenceEngine:
                 self.operator_successes[op_name] += 1
                 rule.compression_benefit = -delta_l
                 rule.confidence = min(1.0, 0.3 + abs(delta_l) * 10)
-                self.rules[rule.id] = rule
+                self._add_rule(rule)
                 self.total_compression += abs(delta_l)
                 self._track_rule_diversity(rule)
                 reason = f"compressed={delta_l:.4f}"
@@ -930,7 +939,7 @@ class SelfReferenceEngine:
                 self._stagnation_since_last_success += 1
 
             # Multi-level escape + exploration re-entry
-            if self._consecutive_failures >= 4 and not accepted:
+            if self._consecutive_failures >= self._stagnation_threshold and not accepted:
                 fallback_result = self._exploration_fallback_tick(l_before)
                 if fallback_result:
                     # Fallback succeeded → force exploration for a few ticks
@@ -975,7 +984,7 @@ class SelfReferenceEngine:
             self.operator_successes[op_name] += 1
             rule.compression_benefit = -delta_l
             rule.confidence = min(1.0, 0.3 + abs(delta_l) * 10)
-            self.rules[rule.id] = rule
+            self._add_rule(rule)
             self.total_compression += abs(delta_l)
             self._track_rule_diversity(rule)
             reason = f"compressed={delta_l:.4f}"
@@ -1057,7 +1066,7 @@ class SelfReferenceEngine:
                 self.operator_successes[op_name] += 1
                 rule.compression_benefit = -delta_l
                 rule.confidence = min(1.0, 0.3 + abs(delta_l) * 10)
-                self.rules[rule.id] = rule
+                self._add_rule(rule)
                 self.total_compression += abs(delta_l)
                 self._track_rule_diversity(rule)
                 self._update_operator_weight(op_name, True, delta_l, True)
@@ -1085,7 +1094,7 @@ class SelfReferenceEngine:
                 self.operator_successes["dissolve"] += 1
                 rule.compression_benefit = -delta_l
                 rule.confidence = 0.3
-                self.rules[rule.id] = rule
+                self._add_rule(rule)
                 self.total_compression += abs(delta_l)
                 self._track_rule_diversity(rule)
                 self._consecutive_failures = 0
@@ -1256,6 +1265,35 @@ class SelfReferenceEngine:
         self.operator_traces.append(trace)
         if len(self.operator_traces) > self._max_trace_history:
             self.operator_traces = self.operator_traces[-self._max_trace_history:]
+
+    def _add_rule(self, rule):
+        """Add or update rule with cap-based eviction and dedup."""
+        # Dedup: skip if nearly identical rule already exists
+        for existing in self.rules.values():
+            if existing.rule_type == rule.rule_type and self._rules_similar(existing, rule):
+                existing.evidence_count += 1
+                existing.confidence = max(existing.confidence, rule.confidence)
+                existing.last_applied = time.time()
+                return
+        self.rules[rule.id] = rule
+        if len(self.rules) > self._max_rules:
+            sorted_rules = sorted(
+                self.rules.values(), key=lambda r: (r.confidence, r.evidence_count)
+            )
+            for stale in sorted_rules[:len(self.rules) - self._max_rules]:
+                del self.rules[stale.id]
+
+    def _rules_similar(self, a, b) -> bool:
+        """Check if two rules are semantically redundant (Jaccard on symbols)."""
+        if a.rule_type != b.rule_type:
+            return False
+        set_a, set_b = set(a.symbols_involved), set(b.symbols_involved)
+        if not set_a or not set_b:
+            return False
+        intersection = set_a & set_b
+        union = set_a | set_b
+        jaccard = len(intersection) / len(union) if union else 0
+        return jaccard > 0.6
 
     # ── Rule diversity ─────────────────────────────
 
