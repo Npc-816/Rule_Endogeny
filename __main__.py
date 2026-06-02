@@ -40,6 +40,12 @@ def main():
     parser.add_argument("--demo", action="store_true", help="Run demo with sample perturbations")
     parser.add_argument("--interactive", action="store_true", help="Interactive perturbation mode")
     parser.add_argument("--lab", action="store_true", help="Launch laboratory GUI")
+    parser.add_argument("--web", action="store_true",
+                        help="Launch web dashboard (FastAPI + browser)")
+    parser.add_argument("--web-port", type=int, default=8080,
+                        help="Web dashboard port (default: 8080)")
+    parser.add_argument("--web-host", default="127.0.0.1",
+                        help="Web dashboard bind address (default: 127.0.0.1)")
     parser.add_argument("--no-autonomous", action="store_true",
                         help="Disable autonomous ticking (manual mode)")
     args = parser.parse_args()
@@ -68,6 +74,13 @@ def main():
     )
 
     if args.lab:
+        sys.argv = [sys.argv[0]]
+        from lab.main import main as lab_main
+        lab_main()
+        return
+
+    if args.web:
+        sys.argv = [sys.argv[0], "--web", "--host", args.web_host, "--port", str(args.web_port)]
         from lab.main import main as lab_main
         lab_main()
         return
