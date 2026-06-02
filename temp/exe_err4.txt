@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "__main__.py", line 207, in <module>
-  File "__main__.py", line 73, in main
-  File "PyInstaller\loader\pyimod02_importers.py", line 385, in exec_module
-  File "lab\main.py", line 23, in <module>
-ModuleNotFoundError: No module named 'lab.rule_browser'

@@ -1,4 +1,0 @@
-556 INFO: PyInstaller: 5.13.2
-557 INFO: Python: 3.11.8
-569 INFO: Platform: Windows-10-10.0.26200-SP0
-25701 ERROR: Hidden import 'numpy.core._methods' not found
