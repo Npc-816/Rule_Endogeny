@@ -1,0 +1,1495 @@
+('X:\\Rule_Endogeny\\build\\temp\\pyinstaller\\PYZ-00.pyz',
+ [('__future__',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\__future__.py',
+   'PYMODULE'),
+  ('_aix_support',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_aix_support.py',
+   'PYMODULE'),
+  ('_bootsubprocess',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_bootsubprocess.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_compression',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_compression.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_strptime',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('argparse',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\ast.py',
+   'PYMODULE'),
+  ('asyncio',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\__init__.py',
+   'PYMODULE'),
+  ('asyncio.base_events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\events.py',
+   'PYMODULE'),
+  ('asyncio.exceptions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\futures.py',
+   'PYMODULE'),
+  ('asyncio.locks',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\locks.py',
+   'PYMODULE'),
+  ('asyncio.log',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\log.py',
+   'PYMODULE'),
+  ('asyncio.mixins',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\mixins.py',
+   'PYMODULE'),
+  ('asyncio.proactor_events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\queues.py',
+   'PYMODULE'),
+  ('asyncio.runners',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\runners.py',
+   'PYMODULE'),
+  ('asyncio.selector_events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\sslproto.py',
+   'PYMODULE'),
+  ('asyncio.staggered',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\streams.py',
+   'PYMODULE'),
+  ('asyncio.subprocess',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\tasks.py',
+   'PYMODULE'),
+  ('asyncio.threads',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\threads.py',
+   'PYMODULE'),
+  ('asyncio.timeouts',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\timeouts.py',
+   'PYMODULE'),
+  ('asyncio.transports',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\trsock.py',
+   'PYMODULE'),
+  ('asyncio.unix_events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\base64.py',
+   'PYMODULE'),
+  ('bdb',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\bdb.py',
+   'PYMODULE'),
+  ('bisect',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('cmd',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\cmd.py',
+   'PYMODULE'),
+  ('code',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\code.py',
+   'PYMODULE'),
+  ('codeop',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\codeop.py',
+   'PYMODULE'),
+  ('concurrent',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\concurrent\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('config', 'X:\\Rule_Endogeny\\config\\__init__.py', 'PYMODULE'),
+  ('contextlib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('copy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\copy.py',
+   'PYMODULE'),
+  ('core', 'X:\\Rule_Endogeny\\core\\__init__.py', 'PYMODULE'),
+  ('core.batch_compressor',
+   'X:\\Rule_Endogeny\\core\\batch_compressor.py',
+   'PYMODULE'),
+  ('core.complexity_tracker',
+   'X:\\Rule_Endogeny\\core\\complexity_tracker.py',
+   'PYMODULE'),
+  ('core.compression_engine',
+   'X:\\Rule_Endogeny\\core\\compression_engine.py',
+   'PYMODULE'),
+  ('core.description_length_tracker',
+   'X:\\Rule_Endogeny\\core\\description_length_tracker.py',
+   'PYMODULE'),
+  ('core.event_bus', 'X:\\Rule_Endogeny\\core\\event_bus.py', 'PYMODULE'),
+  ('core.free_energy_controller',
+   'X:\\Rule_Endogeny\\core\\free_energy_controller.py',
+   'PYMODULE'),
+  ('core.gpu_engine', 'X:\\Rule_Endogeny\\core\\gpu_engine.py', 'PYMODULE'),
+  ('core.kl_divergence_gate',
+   'X:\\Rule_Endogeny\\core\\kl_divergence_gate.py',
+   'PYMODULE'),
+  ('core.memory_store', 'X:\\Rule_Endogeny\\core\\memory_store.py', 'PYMODULE'),
+  ('core.orchestrator', 'X:\\Rule_Endogeny\\core\\orchestrator.py', 'PYMODULE'),
+  ('core.pattern_miner',
+   'X:\\Rule_Endogeny\\core\\pattern_miner.py',
+   'PYMODULE'),
+  ('core.perception', 'X:\\Rule_Endogeny\\core\\perception.py', 'PYMODULE'),
+  ('core.rule_compiler',
+   'X:\\Rule_Endogeny\\core\\rule_compiler.py',
+   'PYMODULE'),
+  ('core.rule_endogeny_core',
+   'X:\\Rule_Endogeny\\core\\rule_endogeny_core.py',
+   'PYMODULE'),
+  ('core.self_reference_engine',
+   'X:\\Rule_Endogeny\\core\\self_reference_engine.py',
+   'PYMODULE'),
+  ('core.symbol_space', 'X:\\Rule_Endogeny\\core\\symbol_space.py', 'PYMODULE'),
+  ('csv',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\csv.py',
+   'PYMODULE'),
+  ('ctypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('decimal',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('difflib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\difflib.py',
+   'PYMODULE'),
+  ('dis',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\dis.py',
+   'PYMODULE'),
+  ('doctest',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\doctest.py',
+   'PYMODULE'),
+  ('email',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('fileinput',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\fileinput.py',
+   'PYMODULE'),
+  ('fractions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('getpass',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\getpass.py',
+   'PYMODULE'),
+  ('gettext',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('glob',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\glob.py',
+   'PYMODULE'),
+  ('gzip',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('hashlib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('hmac',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\hmac.py',
+   'PYMODULE'),
+  ('html',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\html\\__init__.py',
+   'PYMODULE'),
+  ('html.entities',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\html\\entities.py',
+   'PYMODULE'),
+  ('http',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('http.server',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\http\\server.py',
+   'PYMODULE'),
+  ('importlib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources._legacy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\_legacy.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('json',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('lab', 'X:\\Rule_Endogeny\\lab\\__init__.py', 'PYMODULE'),
+  ('lab.control_panel', 'X:\\Rule_Endogeny\\lab\\control_panel.py', 'PYMODULE'),
+  ('lab.convergence_analyzer',
+   'X:\\Rule_Endogeny\\lab\\convergence_analyzer.py',
+   'PYMODULE'),
+  ('lab.dashboard', 'X:\\Rule_Endogeny\\lab\\dashboard.py', 'PYMODULE'),
+  ('lab.data_exporter', 'X:\\Rule_Endogeny\\lab\\data_exporter.py', 'PYMODULE'),
+  ('lab.data_injector', 'X:\\Rule_Endogeny\\lab\\data_injector.py', 'PYMODULE'),
+  ('lab.log_viewer', 'X:\\Rule_Endogeny\\lab\\log_viewer.py', 'PYMODULE'),
+  ('lab.main', 'X:\\Rule_Endogeny\\lab\\main.py', 'PYMODULE'),
+  ('lab.rule_browser', 'X:\\Rule_Endogeny\\lab\\rule_browser.py', 'PYMODULE'),
+  ('lab.utils', 'X:\\Rule_Endogeny\\lab\\utils.py', 'PYMODULE'),
+  ('logging',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('nturl2path',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\nturl2path.py',
+   'PYMODULE'),
+  ('numbers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('numpy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\__init__.py',
+   'PYMODULE'),
+  ('numpy.__config__',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\__config__.py',
+   'PYMODULE'),
+  ('numpy._array_api_info',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_array_api_info.py',
+   'PYMODULE'),
+  ('numpy._core',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\__init__.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_add_newdocs.py',
+   'PYMODULE'),
+  ('numpy._core._add_newdocs_scalars',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_add_newdocs_scalars.py',
+   'PYMODULE'),
+  ('numpy._core._asarray',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_asarray.py',
+   'PYMODULE'),
+  ('numpy._core._dtype',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_dtype.py',
+   'PYMODULE'),
+  ('numpy._core._dtype_ctypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_dtype_ctypes.py',
+   'PYMODULE'),
+  ('numpy._core._exceptions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_exceptions.py',
+   'PYMODULE'),
+  ('numpy._core._internal',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_internal.py',
+   'PYMODULE'),
+  ('numpy._core._methods',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_methods.py',
+   'PYMODULE'),
+  ('numpy._core._string_helpers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_string_helpers.py',
+   'PYMODULE'),
+  ('numpy._core._type_aliases',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_type_aliases.py',
+   'PYMODULE'),
+  ('numpy._core._ufunc_config',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\_ufunc_config.py',
+   'PYMODULE'),
+  ('numpy._core.arrayprint',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\arrayprint.py',
+   'PYMODULE'),
+  ('numpy._core.defchararray',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\defchararray.py',
+   'PYMODULE'),
+  ('numpy._core.einsumfunc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\einsumfunc.py',
+   'PYMODULE'),
+  ('numpy._core.fromnumeric',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py',
+   'PYMODULE'),
+  ('numpy._core.function_base',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\function_base.py',
+   'PYMODULE'),
+  ('numpy._core.getlimits',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\getlimits.py',
+   'PYMODULE'),
+  ('numpy._core.memmap',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\memmap.py',
+   'PYMODULE'),
+  ('numpy._core.multiarray',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\multiarray.py',
+   'PYMODULE'),
+  ('numpy._core.numeric',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\numeric.py',
+   'PYMODULE'),
+  ('numpy._core.numerictypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\numerictypes.py',
+   'PYMODULE'),
+  ('numpy._core.overrides',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\overrides.py',
+   'PYMODULE'),
+  ('numpy._core.printoptions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\printoptions.py',
+   'PYMODULE'),
+  ('numpy._core.records',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\records.py',
+   'PYMODULE'),
+  ('numpy._core.shape_base',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\shape_base.py',
+   'PYMODULE'),
+  ('numpy._core.strings',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\strings.py',
+   'PYMODULE'),
+  ('numpy._core.umath',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_core\\umath.py',
+   'PYMODULE'),
+  ('numpy._distributor_init',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_distributor_init.py',
+   'PYMODULE'),
+  ('numpy._expired_attrs_2_0',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_expired_attrs_2_0.py',
+   'PYMODULE'),
+  ('numpy._globals',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_globals.py',
+   'PYMODULE'),
+  ('numpy._pytesttester',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_pytesttester.py',
+   'PYMODULE'),
+  ('numpy._typing',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy._typing._add_docstring',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_add_docstring.py',
+   'PYMODULE'),
+  ('numpy._typing._array_like',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_array_like.py',
+   'PYMODULE'),
+  ('numpy._typing._char_codes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_char_codes.py',
+   'PYMODULE'),
+  ('numpy._typing._dtype_like',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_dtype_like.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_nbit.py',
+   'PYMODULE'),
+  ('numpy._typing._nbit_base',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_nbit_base.py',
+   'PYMODULE'),
+  ('numpy._typing._nested_sequence',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_nested_sequence.py',
+   'PYMODULE'),
+  ('numpy._typing._scalars',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_scalars.py',
+   'PYMODULE'),
+  ('numpy._typing._shape',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_shape.py',
+   'PYMODULE'),
+  ('numpy._typing._ufunc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_typing\\_ufunc.py',
+   'PYMODULE'),
+  ('numpy._utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_utils\\__init__.py',
+   'PYMODULE'),
+  ('numpy._utils._convertions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_utils\\_convertions.py',
+   'PYMODULE'),
+  ('numpy._utils._inspect',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\_utils\\_inspect.py',
+   'PYMODULE'),
+  ('numpy.char',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\char\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\core\\__init__.py',
+   'PYMODULE'),
+  ('numpy.core._utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\core\\_utils.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ctypeslib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ctypeslib._ctypeslib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ctypeslib\\_ctypeslib.py',
+   'PYMODULE'),
+  ('numpy.dtypes',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\dtypes.py',
+   'PYMODULE'),
+  ('numpy.exceptions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\exceptions.py',
+   'PYMODULE'),
+  ('numpy.f2py',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py.__version__',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\__version__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\_backends\\__init__.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._backend',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\_backends\\_backend.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._distutils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\_backends\\_distutils.py',
+   'PYMODULE'),
+  ('numpy.f2py._backends._meson',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\_backends\\_meson.py',
+   'PYMODULE'),
+  ('numpy.f2py._isocbind',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\_isocbind.py',
+   'PYMODULE'),
+  ('numpy.f2py.auxfuncs',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\auxfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.capi_maps',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\capi_maps.py',
+   'PYMODULE'),
+  ('numpy.f2py.cb_rules',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\cb_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.cfuncs',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\cfuncs.py',
+   'PYMODULE'),
+  ('numpy.f2py.common_rules',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\common_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.crackfortran',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\crackfortran.py',
+   'PYMODULE'),
+  ('numpy.f2py.diagnose',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\diagnose.py',
+   'PYMODULE'),
+  ('numpy.f2py.f2py2e',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\f2py2e.py',
+   'PYMODULE'),
+  ('numpy.f2py.f90mod_rules',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\f90mod_rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.func2subr',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\func2subr.py',
+   'PYMODULE'),
+  ('numpy.f2py.rules',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\rules.py',
+   'PYMODULE'),
+  ('numpy.f2py.symbolic',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\symbolic.py',
+   'PYMODULE'),
+  ('numpy.f2py.use_rules',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\f2py\\use_rules.py',
+   'PYMODULE'),
+  ('numpy.fft',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\fft\\__init__.py',
+   'PYMODULE'),
+  ('numpy.fft._helper',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\fft\\_helper.py',
+   'PYMODULE'),
+  ('numpy.fft._pocketfft',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\fft\\_pocketfft.py',
+   'PYMODULE'),
+  ('numpy.lib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.lib._array_utils_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_array_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraypad_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_arraypad_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arraysetops_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_arraysetops_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._arrayterator_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_arrayterator_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._datasource',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_datasource.py',
+   'PYMODULE'),
+  ('numpy.lib._format_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_format_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._function_base_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_function_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._histograms_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_histograms_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._index_tricks_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_index_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._iotools',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_iotools.py',
+   'PYMODULE'),
+  ('numpy.lib._nanfunctions_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_nanfunctions_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._npyio_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_npyio_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._polynomial_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_polynomial_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._scimath_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_scimath_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._shape_base_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_shape_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._stride_tricks_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_stride_tricks_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._twodim_base_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_twodim_base_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._type_check_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_type_check_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._ufunclike_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_ufunclike_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._utils_impl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_utils_impl.py',
+   'PYMODULE'),
+  ('numpy.lib._version',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\_version.py',
+   'PYMODULE'),
+  ('numpy.lib.array_utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\array_utils.py',
+   'PYMODULE'),
+  ('numpy.lib.format',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\format.py',
+   'PYMODULE'),
+  ('numpy.lib.introspect',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\introspect.py',
+   'PYMODULE'),
+  ('numpy.lib.mixins',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\mixins.py',
+   'PYMODULE'),
+  ('numpy.lib.npyio',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\npyio.py',
+   'PYMODULE'),
+  ('numpy.lib.recfunctions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\recfunctions.py',
+   'PYMODULE'),
+  ('numpy.lib.scimath',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\scimath.py',
+   'PYMODULE'),
+  ('numpy.lib.stride_tricks',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\lib\\stride_tricks.py',
+   'PYMODULE'),
+  ('numpy.linalg',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\linalg\\__init__.py',
+   'PYMODULE'),
+  ('numpy.linalg._linalg',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\linalg\\_linalg.py',
+   'PYMODULE'),
+  ('numpy.ma',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ma\\__init__.py',
+   'PYMODULE'),
+  ('numpy.ma.core',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ma\\core.py',
+   'PYMODULE'),
+  ('numpy.ma.extras',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ma\\extras.py',
+   'PYMODULE'),
+  ('numpy.ma.mrecords',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\ma\\mrecords.py',
+   'PYMODULE'),
+  ('numpy.matlib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\matlib.py',
+   'PYMODULE'),
+  ('numpy.matrixlib',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\matrixlib\\__init__.py',
+   'PYMODULE'),
+  ('numpy.matrixlib.defmatrix',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\matrixlib\\defmatrix.py',
+   'PYMODULE'),
+  ('numpy.polynomial',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\__init__.py',
+   'PYMODULE'),
+  ('numpy.polynomial._polybase',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\_polybase.py',
+   'PYMODULE'),
+  ('numpy.polynomial.chebyshev',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\chebyshev.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\hermite.py',
+   'PYMODULE'),
+  ('numpy.polynomial.hermite_e',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\hermite_e.py',
+   'PYMODULE'),
+  ('numpy.polynomial.laguerre',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\laguerre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.legendre',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\legendre.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polynomial',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\polynomial.py',
+   'PYMODULE'),
+  ('numpy.polynomial.polyutils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\polynomial\\polyutils.py',
+   'PYMODULE'),
+  ('numpy.random',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\random\\__init__.py',
+   'PYMODULE'),
+  ('numpy.random._pickle',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\random\\_pickle.py',
+   'PYMODULE'),
+  ('numpy.rec',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\rec\\__init__.py',
+   'PYMODULE'),
+  ('numpy.strings',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\strings\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\testing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\testing\\_private\\__init__.py',
+   'PYMODULE'),
+  ('numpy.testing._private.extbuild',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\testing\\_private\\extbuild.py',
+   'PYMODULE'),
+  ('numpy.testing._private.utils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py',
+   'PYMODULE'),
+  ('numpy.testing.overrides',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\testing\\overrides.py',
+   'PYMODULE'),
+  ('numpy.typing',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\typing\\__init__.py',
+   'PYMODULE'),
+  ('numpy.version',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\numpy\\version.py',
+   'PYMODULE'),
+  ('opcode',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('pdb',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pdb.py',
+   'PYMODULE'),
+  ('pickle',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pkgutil',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pkgutil.py',
+   'PYMODULE'),
+  ('platform',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\platform.py',
+   'PYMODULE'),
+  ('pprint',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('psutil',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\psutil\\__init__.py',
+   'PYMODULE'),
+  ('psutil._common',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\psutil\\_common.py',
+   'PYMODULE'),
+  ('psutil._ntuples',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\psutil\\_ntuples.py',
+   'PYMODULE'),
+  ('psutil._pswindows',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\psutil\\_pswindows.py',
+   'PYMODULE'),
+  ('py_compile',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('pydoc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pydoc.py',
+   'PYMODULE'),
+  ('pydoc_data',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pydoc_data\\__init__.py',
+   'PYMODULE'),
+  ('pydoc_data.topics',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\pydoc_data\\topics.py',
+   'PYMODULE'),
+  ('queue',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\queue.py',
+   'PYMODULE'),
+  ('quopri',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\random.py',
+   'PYMODULE'),
+  ('runpy',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\runpy.py',
+   'PYMODULE'),
+  ('secrets',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\secrets.py',
+   'PYMODULE'),
+  ('selectors',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('shlex',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\shlex.py',
+   'PYMODULE'),
+  ('shutil',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\socket.py',
+   'PYMODULE'),
+  ('socketserver',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\socketserver.py',
+   'PYMODULE'),
+  ('ssl',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('statistics',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('string',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\string.py',
+   'PYMODULE'),
+  ('stringprep',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('sysconfig',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\sysconfig.py',
+   'PYMODULE'),
+  ('tarfile',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\threading.py',
+   'PYMODULE'),
+  ('tkinter',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\__init__.py',
+   'PYMODULE'),
+  ('tkinter.commondialog',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\commondialog.py',
+   'PYMODULE'),
+  ('tkinter.constants',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\constants.py',
+   'PYMODULE'),
+  ('tkinter.dialog',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\dialog.py',
+   'PYMODULE'),
+  ('tkinter.filedialog',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\filedialog.py',
+   'PYMODULE'),
+  ('tkinter.font',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\font.py',
+   'PYMODULE'),
+  ('tkinter.messagebox',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\messagebox.py',
+   'PYMODULE'),
+  ('tkinter.scrolledtext',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\scrolledtext.py',
+   'PYMODULE'),
+  ('tkinter.simpledialog',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\simpledialog.py',
+   'PYMODULE'),
+  ('tkinter.ttk',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tkinter\\ttk.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('tty',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\tty.py',
+   'PYMODULE'),
+  ('typing',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\typing.py',
+   'PYMODULE'),
+  ('typing_extensions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\site-packages\\typing_extensions.py',
+   'PYMODULE'),
+  ('webbrowser',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\webbrowser.py',
+   'PYMODULE'),
+  ('xml',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xmlrpc\\__init__.py',
+   'PYMODULE'),
+  ('xmlrpc.client',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\xmlrpc\\client.py',
+   'PYMODULE'),
+  ('zipfile',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\zipfile.py',
+   'PYMODULE'),
+  ('zipimport',
+   'E:\\Program '
+   'Files\\Tencent\\Marvis\\MarvisAgent\\1.0.1100.158\\runtime\\python311\\Lib\\zipimport.py',
+   'PYMODULE')])

@@ -1,0 +1,11 @@
+============================================================
+  Rule_Endogeny
+  Non-equilibrium Steady-State Information Compression
+============================================================
+  Data dir : data
+  KL threshold : 0.1
+  Compression threshold : 0.05
+  Batch interval : 60.0s
+  Principle : L_total = L(model) + L(data|model)
+============================================================
+
