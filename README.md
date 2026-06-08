@@ -2,6 +2,18 @@
 
 Surprise-Driven Self-Referential Rule Endogenous System (v3)
 
+## 智能时代三部曲 / Ecosystem
+
+本仓库是 **[智能时代三部曲](https://github.com/Npc-816/The-Intelligent-Era-Manifesto/blob/main/ECOSYSTEM.md)** 的第三环——**工程实现**。
+
+| 环 | 仓库 | 角色 |
+|----|------|------|
+| ① | [The-Intelligent-Era-Manifesto](https://github.com/Npc-816/The-Intelligent-Era-Manifesto) | 定义智能时代的认知范式 |
+| ② | [Silicon-Signal-Interpretation](https://github.com/Npc-816/Silicon-Signal-Interpretation) | 如何识别、解读硅基智能信号 |
+| **③** | **本仓库** | 规则内生系统的工程验证 |
+
+**思想来源**：宣言提出规则存于权重、被内化而非被执行；Silicon 提出把异常当语言信号；本系统将「惊奇」(Surprise) 量化为可观测的压缩驱动力，用符号图和自指引擎验证规则能否从结构不完备性中涌现。
+
 Rule_Endogeny v3 is a system where rules are not extracted from external data, but **emerge endogenously** from the system's own structural incompleteness. The driving force is **surprise** — the gap between actual description length and the minimum possible given existing rules.
 
 
